@@ -21,6 +21,14 @@
 
 ---
 
+### Open Source
+
+| Project | Commits |
+|---|---|
+| [googleapis/genai-toolbox](https://github.com/googleapis/genai-toolbox) | [view contributions](https://github.com/googleapis/genai-toolbox/commits/main/?author=yaroslav-koval) |
+
+---
+
 ### Tech Stack
 
 <div align="center">
@@ -75,14 +83,6 @@
 ![Logstash](https://img.shields.io/badge/Logstash-005571?style=for-the-badge&logo=logstash&logoColor=white)
 
 </div>
-
----
-
-### Open Source
-
-| Project | Commits |
-|---|---|
-| [googleapis/genai-toolbox](https://github.com/googleapis/genai-toolbox) | [view contributions](https://github.com/googleapis/genai-toolbox/commits/main/?author=yaroslav-koval) |
 
 ---
 
